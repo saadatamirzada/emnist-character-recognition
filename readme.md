@@ -6,7 +6,6 @@ This project is a full-stack Machine Learning application that recognizes handwr
 
 ```
 emnist_project
-├── app.py                 # Flask backend for inference
 ├── model/ 
 │   ├── model_train.ipynb  # Jupyter Notebook for preprocessing and training
 │   └── install_data.py    # Downloads and prepares the EMNIST dataset
@@ -15,8 +14,11 @@ emnist_project
 │   └── style.css          # UI styling
 ├── templates/
 │   └── index.html         # Web interface
-├── requirements.txt       # For installing requried libraries
-└── emnist_model.h5        # Trained model
+├── Demo.mp4               # Demo Video
+├── app.py                 # Flask backend for inference
+├── emnist_model.h5        # Trained model
+├── readme.md              # Readme File
+└── requirements.txt       # For installing requried libraries
 ```
 
 ## Setup and Usage
